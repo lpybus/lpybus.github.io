@@ -3,20 +3,68 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lawton Pybus, PhD · UX Research</title>
-  <meta name="description" content="Writing, podcast interviews and talks by Lawton Pybus, a UX researcher with a PhD in human factors.">
+  <title>Lawton Pybus, PhD · UX Research &amp; Strategy</title>
+  <meta name="description" content="Lawton Pybus leads a UX research team at MeasuringU and co-founded Drill Bit Labs. Explore his writing and talks on benchmarking, AI and research careers.">
+  <link rel="canonical" href="https://lawtonpybus.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lawtonpybus.com/">
+  <meta property="og:title" content="Lawton Pybus, PhD · UX Research &amp; Strategy">
+  <meta property="og:description" content="Research consulting, writing and talks on measuring UX, building teams and testing AI against real users.">
+  <meta property="og:image" content="https://lawtonpybus.com/lawton-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lawton Pybus, PhD · UX Research and Strategy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://lawtonpybus.com/lawton-social.jpg">
   <link rel="stylesheet" href="landing.css">
+  <style>
+    .intro-links { display: flex; flex-wrap: wrap; gap: .6rem 1.35rem; }
+    @media (max-width: 43rem) { .intro-links { grid-column: 1 / -1; } }
+    header .bio { max-width: 59ch; margin-block: 1rem; }
+    .bio p { margin: 0; }
+    .bio p + p { margin-top: .6rem; }
+    @media(max-width:43rem) { .bio { grid-column: 1 / -1; } }
+    .figures { display: grid; text-align: center; grid-template-columns: repeat(3,1fr); margin: 2rem 0 0; gap: 1.3rem; border-top: 1px solid var(--rule); padding-top: 1.4rem; }
+    .figures dt { font: 600 1.85rem/1.2 "Space Grotesk", sans-serif; color: var(--accent); }
+    .figures dd { margin: .3rem 0 0; color: #344763; font-size: .9rem; }
+    @media(max-width:43rem) {
+      .figures { gap:.5rem; }
+      .figures dt { font-size:clamp(1.25rem,5vw,1.75rem); }
+      .figures dd { font-size:.82rem; text-wrap:balance; }
+    }
+    .successor { display:block; font-size:.8rem; font-weight:400; margin-bottom:.2rem; }
+    .archive-toggle { width:auto; height:auto; border:0; padding:1.2rem 0; font:inherit; color:var(--accent); overflow-anchor:none; }
+    .archive-toggle::before { content:"▸"; margin-right:.45em; }
+    .archive-toggle[aria-expanded="true"]::before { content:"▴"; }
+    .archive-toggle:enabled:hover { background:transparent; color:var(--accent); text-decoration:underline; }
+    .archive-toggle:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+    .shows img { height:auto; }
+    @media(min-width:48.01rem) { header { background-image:linear-gradient(90deg,white 48%,#ffffffee 60%,#ffffff25 86%), var(--plot), linear-gradient(#174ac715 1px,transparent 1px),linear-gradient(90deg,#174ac715 1px,transparent 1px); } }
+    .timeline li:is(:hover, :active) img { filter: none; mix-blend-mode: normal; }
+    @media (prefers-reduced-motion: no-preference) {
+      .timeline img { transition: filter .18s ease; }
+    }
+    nav a { white-space: nowrap; }
+    nav a img { filter: grayscale(1); vertical-align: -.16em; margin-right: .35em; width: 1.1em; height: 1.1em; border-radius: 2px; }
+    @media (max-width: 25rem) { nav { column-gap: .7rem; } }
+    @media (max-width: 22rem) { nav { flex-direction: column; align-items: start; } }
+  </style>
 </head>
 <body>
   <main>
     <header>
       <h1>Lawton Pybus<small>, PhD</small></h1>
       <div class="portrait"><img src="lawton.jpg" width="180" height="180" alt="Lawton Pybus"></div>
-      <p>Hi, I’m Lawton! I’m a Sr. Lead UX Researcher at <a href="https://measuringu.com/">MeasuringU</a> in Denver. I help teams figure out how easy their products are to use and how they compare with the competition. I write about research methods, AI, and the UX job market.</p>
-      <a class="profile" href="https://www.linkedin.com/in/lawtonpybus/">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M5 9v10h3V9zm1.5-5a1.75 1.75 0 1 0 .01 3.5A1.75 1.75 0 0 0 6.5 4M10 9v10h3v-5.4c0-2.8 3.7-3 3.7 0V19H20v-6.2c0-4.7-5-5-7-2.5V9z" fill-rule="evenodd"/></svg>
-        LinkedIn
-      </a>
+      <div class="bio">
+        <p>Hi, I’m Lawton! I lead a research team at <a href="https://measuringu.com/">MeasuringU</a> in Denver. We help clients figure out how their products compare with the competition and what to improve first.</p>
+        <p>I co-founded Drill Bit Labs, a research and strategy consultancy that operated from 2024 to 2025. I have a PhD in human factors and write about measuring UX, building teams, and where AI belongs in research and where it doesn’t.</p>
+      </div>
+      <div class="intro-links">
+        <a class="profile" href="https://www.linkedin.com/in/lawtonpybus/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M5 9v10h3V9zm1.5-5a1.75 1.75 0 1 0 .01 3.5A1.75 1.75 0 0 0 6.5 4M10 9v10h3v-5.4c0-2.8 3.7-3 3.7 0V19H20v-6.2c0-4.7-5-5-7-2.5V9z" fill-rule="evenodd"/></svg>
+          LinkedIn
+        </a>
+      </div>
     </header>
     <section aria-labelledby="career-heading">
       <div class="bar">
@@ -42,7 +90,7 @@
         <li>
           <time>2021–2023</time>
           <img src="images/userzoom.jpg" alt="" width="40" height="40">
-          UserZoom
+          UserZoom <span class="successor">(now part of UserTesting)</span>
           <small>Lead UX Researcher → Sr. Manager, UX Research</small>
         </li>
         <li>
@@ -70,6 +118,11 @@
           <small>UX Intern</small>
         </li>
       </ol>
+      <dl class="figures" aria-label="Research and consulting in numbers">
+        <div><dt>38</dt><dd>projects for 19 clients in 2026</dd></div>
+        <div><dt>3+ years</dt><dd>managing <span style="white-space:nowrap">4–6</span> direct reports</dd></div>
+        <div><dt>15K+</dt><dd>LinkedIn followers</dd></div>
+      </dl>
     </section>
     <section aria-labelledby="writing">
       <div class="bar">
@@ -80,44 +133,44 @@
         </div>
       </div>
       <div id="articles" class="rail">
-        <a href="https://www.quarterinchhole.com/p/self-paced-ux-research-degree">
-          <img src="images/qtop1.webp" alt="">
-          <span>The ¼″ Hole</span>
-          <strong>A self-paced degree in UX research</strong>
-          <p>Here’s how I’d build a UX research curriculum on a budget, from foundational reading to hands-on practice.</p>
-        </a>
         <a href="https://depth.drillbitlabs.com/p/your-brain-on-chatgpt-for-ux-research">
-          <img src="images/dtop0.webp" alt="">
+          <img src="images/dtop0.webp" width="446" height="440" alt="">
           <span>Depth</span>
           <strong>The MIT study that could change how UX researchers use AI</strong>
           <p>What happens to your thinking when you ask ChatGPT for a first draft instead of writing one yourself?</p>
         </a>
-        <a href="https://medium.com/p/5a94c4637127">
-          <img src="images/med23.webp" alt="">
-          <span>Medium</span>
-          <strong>How have the layoffs impacted UX roles?</strong>
-          <p>I looked at who lost their jobs in the 2022 tech layoffs and how researchers fared compared with designers.</p>
-        </a>
         <a href="https://depth.drillbitlabs.com/p/what-we-can-learn-from-ux-research">
-          <img src="images/dtop2.webp" alt="">
+          <img src="images/dtop2.webp" width="440" height="440" alt="">
           <span>Depth</span>
           <strong>What we can learn from UX Research job descriptions</strong>
           <p>We used job postings to map how employers’ expectations change as researchers move up the career ladder.</p>
         </a>
         <a href="https://www.quarterinchhole.com/p/measuring-users-mental-models">
-          <img src="images/qtop4.webp" alt="">
+          <img src="images/qtop4.webp" width="440" height="440" alt="">
           <span>The ¼″ Hole</span>
           <strong>Measuring users’ mental models</strong>
           <p>How can you tell whether a product works the way people expect it to?</p>
         </a>
+        <a href="https://medium.com/p/5a94c4637127">
+          <img src="images/med23.webp" width="320" height="214" alt="">
+          <span>Medium</span>
+          <strong>How have the layoffs impacted UX roles?</strong>
+          <p>I looked at who lost their jobs in the 2022 tech layoffs and how researchers fared compared with designers.</p>
+        </a>
+        <a href="https://www.quarterinchhole.com/p/self-paced-ux-research-degree">
+          <img src="images/qtop1.webp" width="440" height="440" alt="">
+          <span>The ¼″ Hole</span>
+          <strong>A self-paced degree in UX research</strong>
+          <p>Here’s how I’d build a UX research curriculum on a budget, from foundational reading to hands-on practice.</p>
+        </a>
         <a href="https://medium.com/p/f8f6f89b5a2e">
-          <img src="images/med21.webp" alt="">
+          <img src="images/med21.webp" width="320" height="214" alt="">
           <span>Medium</span>
           <strong>Can ChatGPT write a proper usability test script?</strong>
           <p>I asked ChatGPT to write a usability test and checked where a researcher would need to step in.</p>
         </a>
         <a href="https://medium.com/p/3ba961ad67bd">
-          <img src="images/med35.webp" alt="">
+          <img src="images/med35.webp" width="320" height="214" alt="">
           <span>Medium</span>
           <strong>Why I won’t be participating in ADPList’s controversial feature</strong>
           <p>I make the case for keeping mentorship free so the next generation can pay it forward.</p>
@@ -125,9 +178,9 @@
       </div>
       <nav aria-label="All writing">
         <span>Find more at</span>
-        <a href="https://depth.drillbitlabs.com/">Depth</a>
-        <a href="https://www.quarterinchhole.com/">The ¼″ Hole</a>
-        <a href="https://lawtonpybus.medium.com/">Medium</a>
+        <a href="https://depth.drillbitlabs.com/"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAtGVYSWZJSSoACAAAAAYAEgEDAAEAAAABAAAAGgEFAAEAAABWAAAAGwEFAAEAAABeAAAAKAEDAAEAAAACAAAAEwIDAAEAAAABAAAAaYcEAAEAAABmAAAAAAAAAEgAAAABAAAASAAAAAEAAAAGAACQBwAEAAAAMDIxMAGRBwAEAAAAAQIDAACgBwAEAAAAMDEwMAGgAwABAAAA//8AAAKgBAABAAAAIAAAAAOgBAABAAAAIAAAAAAAAACR/tRfAAAACXBIWXMAAAsTAAALEwEAmpwYAAADrklEQVRYheWX22scdRTH53eZ287szGx2dnPbZNWulWirKYXSWig+qCBURPoiaF9EW6iFPIX+B4IXBBV9KPFFvBZFoQgW+yKCVUGCpWJqYtsk67Z7SWd2du5X+UU3RAnS7Kwu4vfp/A6/M+cznHN+8xuK+r8LdA2OydxZUu96k6W5O3p50Jpx/a0b2rXntxuHuwZJnuVzD1I9yg+9ai9xsGv0+uZdhZFfTwWQVhAisac4qk/KsNk9AwXIicUnAABoYAAM5nfkpfHjAwMgKuUrL4u8cogaFAAAkK+MTn+uyqWTAMCNEd8sGjPFolKe3Yih/tA95QO/MJhPNYqb5YfuVd1snLG9znycRCZG9IjI5w4pQuEIGdkfly/sIPu2pOyHGMzdXlQmT/2rJehFkBqw8F8da53anBc4SwhiWZXGjmlm44wfussQQC6fHXtaM+sfCKx8oO20PlOlsWfJ+Glm/R3SgKS+qQF0s/Ehac4ojgzXty75gXMNI6YYRF6NgFlu+2tKBriuLb8g8UMPEwDdan6CIR7qBQBu5eQYcZfAyQfJm5O16epf2l7ne1lQH9tugp4ANPPGey2jNpcTh58k64JcmuEYYcr17Z8271tpLjyzVJt/gNi61fx4YfW73bZnfJuqBKpUes4P3VWMsCJl1MMY0SpGzDCD+dviJHKKyuSswEr7dpUPrqwHAAoCANkkjp31ByK6kAqgZVTfiOLQID3QtlpnSRkETtofhqGmWY33BU66n0HsBM9m9/ZjnuBWTi9wFoPQXc2w0noSBOlcefjutyEAbEEunZQE9TDVJ+GtnDwj3hsnsd+2W2f7leiWAYrK5GwYBQ0AACuw8n7HNy9hxKzXdaIwNccx2ekkiT1Sd+KLk6hDUQBBADN9AWjoKy9xjLh7PF95hayraz/PtK3WpzvH935je/qF1ebCMQAATcaUZ7PTrXb1dVLKkrrz1Zw4/FRqgM2Kk8gy7JvnpIz6KBkz4iNTgRCdJyel45k/kBYhdwCeEe+jqCSkKID70IT2om41P9I69XepJAld37yom78DQIiyDOYmO/bNcySxIhQe79ja+abx6+mLV78aWjNqp7cDgLpGUZmYId0exkEzTmKbHLsAAKyIhSOj+cqLfuhc4Whhitz7yHdhKDtyFCEse4F9OcNJ+0aU8qmESnxJyD9CI2b075JGcag129XXiL1xIamM7fkizY/JdtRxtPNLtfmH/gSQ9tfsVuUF7pVq6/IJ17cX/8k8/x39BkeXbS5a2RlBAAAAAElFTkSuQmCC" width="16" height="16" alt="">Depth</a>
+        <a href="https://www.quarterinchhole.com/"><img src="data:image/jpeg;base64,/9j/4QC8RXhpZgAASUkqAAgAAAAGABIBAwABAAAAAQAAABoBBQABAAAAVgAAABsBBQABAAAAXgAAACgBAwABAAAAAgAAABMCAwABAAAAAQAAAGmHBAABAAAAZgAAAAAAAABIAAAAAQAAAEgAAAABAAAABgAAkAcABAAAADAyMTABkQcABAAAAAECAwAAoAcABAAAADAxMDABoAMAAQAAAP//AAACoAQAAQAAACAAAAADoAQAAQAAACAAAAAAAAAA/9sAQwAGBgYGBwYHCAgHCgsKCwoPDgwMDg8WEBEQERAWIhUZFRUZFSIeJB4cHiQeNiomJio2PjQyND5MRERMX1pffHyn/9sAQwEGBgYGBwYHCAgHCgsKCwoPDgwMDg8WEBEQERAWIhUZFRUZFSIeJB4cHiQeNiomJio2PjQyND5MRERMX1pffHyn/8IAEQgAIAAgAwEiAAIRAQMRAf/EABkAAAMBAQEAAAAAAAAAAAAAAAAFBgIBB//EABUBAQEAAAAAAAAAAAAAAAAAAAMC/9oADAMBAAIQAxAAAAH1QJA1q9LuVDSOsU5qN87Uf//EAB0QAAEFAQADAAAAAAAAAAAAAAIBAwQQEQATITH/2gAIAQEAAQUCrfafemuF5kc5sDGpI7IjoqDlPBsgRyv/xAAdEQABBAIDAAAAAAAAAAAAAAABAAIDERITITFi/9oACAEDAQE/AYYjK/EGuFXdlQSa3OPkpxyJK//EABsRAAIDAAMAAAAAAAAAAAAAAAABAgMREjFi/9oACAECAQE/AbbFXHcN6Loc4pekJYkj/8QAHhAAAQQBBQAAAAAAAAAAAAAAAQACEBESAzFBUoH/2gAIAQEABj8Ckxjk4ADhOHU0nnLd1gQ/ylRuyZ0TP//EAB4QAQACAwACAwAAAAAAAAAAAAERIQAQMVFhcYGh/9oACAEBAAE/IdAUz6M6PrSWACkhfxkUQ8YXMBi9C8Wx47phRb+Bj6xOnHjgDUZxLJZ4vAMGv//aAAwDAQACAAMAAAAQ5m6F/8QAHBEBAAICAwEAAAAAAAAAAAAAAQARITFBUXGx/9oACAEDAQE/EKUMirqiJDAQEO7h3tKR7s+RVeW5/8QAHBEBAQEAAQUAAAAAAAAAAAAAAREAITFBUWFx/9oACAECAQE/EKGnkAPeLYKNr4mWVwI/OjjM7G//xAAgEAEAAgEEAwEBAAAAAAAAAAABESEAEDFBUXGBkWGh/9oACAEBAAE/ENIsK5Pr7yDurA/gbfdAMDiQ3lOV4aRDSClhrtkxVJsS3JYCL7L0PSa6QEFufGXmEZq4QUhKp9ZMwW7ru+dJ5WGzqh4bX1lnGWVVX+8dGn//2Q==" width="16" height="16" alt="">The ¼″ Hole</a>
+        <a href="https://lawtonpybus.medium.com/"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAtGVYSWZJSSoACAAAAAYAEgEDAAEAAAABAAAAGgEFAAEAAABWAAAAGwEFAAEAAABeAAAAKAEDAAEAAAACAAAAEwIDAAEAAAABAAAAaYcEAAEAAABmAAAAAAAAAEgAAAABAAAASAAAAAEAAAAGAACQBwAEAAAAMDIxMAGRBwAEAAAAAQIDAACgBwAEAAAAMDEwMAGgAwABAAAA//8AAAKgBAABAAAAIAAAAAOgBAABAAAAIAAAAAAAAACR/tRfAAADkUlEQVR4nMVXSS+rURh+Wp0kIoawwRUWppVFFxKLuyBlIWFLYloQs4hIV5K7ub+gxAIhbLDQuGIjFliIBd20psbQurUgSI1FtefmPen36Vcdk0uf5CRneN/zPt93njO8wAeyARgA2AB4ALD/XGhOuy9GDgLwE8DNFwQNVW59MTlyvjm4UChmTgKA3/5svhGJAJQy37r8QHxgl/nEIY8TAa/Mtx5xgyJYp1qtRnNzM4qLiyX96+vrWFpaCjthWloahoeHJX1WqxXT09NwuVxBfViwolQqmcViYf44Pj5mCoUirLoHBwclPlarlalUqnA+CDloNBpZIGpra0PaE7nDw0Pm8XhE+5WVlbCE5ZHWyGKxSNrd3d0hbaurq3FwcIC3tzexz+v1hp1fHonA6OgoGPvQaUVFBUpKSoLa9vb2cvtISE5ORk1NDTo6OiIT2N3dxfb29gdjuRxdXV2f7EiwmZmZ2NjYCDmXTCbjvjabDX19fXh6ekJEDWi1WtbQ0CDRgdPpZCkpKRJbg8HA2trauA5cLpdou7y8LNro9Xrm9XrZ/v4+02g00YlQq9VyY4fDISHR398v2hGZ09NTlpSUFJJAUVERe3195X0DAwPRi5Dw8vKCiYkJ+KOzsxMJCXSVAI2NjVhcXMTj4yNCgdZbpVLxuv+SKhAlxsfHodfrodFoeLuwsBA6nQ6rq6tob29HXV1dWP/KykqxXl9fj6qqqtgIXFxcwGg0cmcBPT09fIecnZ3h5OQkpK9CoUBeXp64Lefm5nB/fy+Os0gaENrl5eVcRALe39+ZyWRiOp1OchgFakCtVjO3283b5F9QUBCbBgRsbW3BZDKJbdIA3Rtra2sIB7fbjYeHB3Er0oElQI4YQL97ZGRE0jc2NhbxtKNxs9kstoeGhpCRkRE7AcLCwgKurq543el0YnZ2FtGAdomA7OxsLt7S0tLYCTw/P2NycpLXZ2ZmcHd3F5Xf1NQUzs/PxTYFF5YzqADpCjWbzaypqenTWG5uLhcaHS6BY/n5+VycAvb29vjVTmNlZWXs5uZGcqAlAPgVyJaE1dLSwoWTmpqK6+trXF5eiuP01UdHR9jc3JT4ZWVlobW1lT9AdnZ2eLHb7fyX061Kd8D8/DwSExORnp7OBSmL15OMgtPFFvdHqRzAX8QPDiKwHEcCf+KZmt36J6mUmlHHdwWnD/6UDhIbSp0pVfuq9JxSf0l6/g8KQQfpiIyZuQAAAABJRU5ErkJggg==" width="16" height="16" alt="">Medium</a>
       </nav>
     </section>
     <section aria-labelledby="podcasts-heading">
@@ -140,49 +193,57 @@
       </div>
       <div id="podcasts" class="shows rail">
         <a href="https://podcasts.apple.com/us/podcast/pms-are-people-too-stakeholders-are-not-the-enemy/id1649102310?i=1000719669928">
-          <img src="images/art0.webp" alt="">
+          <img src="images/art0.webp" width="440" height="440" alt="">
           <span>Beyond UX Design</span>
           <strong>PMs are people too</strong>
         </a>
         <a href="https://podcasts.apple.com/us/podcast/making-sense-of-ux-research-job-leveling-with/id1623408993?i=1000672167653">
-          <img src="images/art5.webp" alt="">
+          <img src="images/art5.webp" width="440" height="440" alt="">
           <span>What Is Wrong with Hiring</span>
           <strong>Making sense of UX research job leveling</strong>
         </a>
         <a href="https://podcasts.apple.com/us/podcast/lawton-pybus-understanding-the-value-of-ux-in-lean-times/id1552607805?i=1000688762059">
-          <img src="images/art1.webp" alt="">
+          <img src="images/art1.webp" width="440" height="440" alt="">
           <span>Brave UX</span>
           <strong>Understanding the value of UX in lean times</strong>
         </a>
         <a href="https://samelogic.com/podcast/97-the-science-of-user-acceptance-with-lawton-lybus">
-          <img src="images/art6.webp" alt="">
+          <img src="images/art6.webp" width="440" height="440" alt="">
           <span>Samelogic</span>
           <strong>Predicting product adoption with UX research</strong>
         </a>
         <a href="https://podcasts.apple.com/us/podcast/ep23-the-future-of-ux-research-ai-advanced-methods/id1662370122?i=1000674027518">
-          <img src="images/art3.webp" alt="">
+          <img src="images/art3.webp" width="440" height="440" alt="">
           <span>Experience Designed</span>
           <strong>The future of UX research</strong>
         </a>
         <a href="https://podcasts.apple.com/us/podcast/lawton-thomass-journeys-drill-bit-labs-ft-lawton-pybus/id1698890798?i=1000670958891">
-          <img src="images/art2.webp" alt="">
+          <img src="images/art2.webp" width="440" height="440" alt="">
           <span>UXR Minds</span>
           <strong>Our paths to UX and Drill Bit Labs</strong>
         </a>
         <a href="https://www.fuegoux.com/podcast/lawton-pybus-building-teams-and-driving-collaboration">
-          <img src="images/art7.webp" alt="">
+          <img src="images/art7.webp" width="650" height="341" alt="">
           <span>Fuego UX</span>
           <strong>Building teams and driving collaboration</strong>
+        </a>
+        <a href="https://open.spotify.com/episode/0CRUJvExI1AAXTMzbgsThE">
+          <img src="lee-and-lee.jpg" width="300" height="300" alt="">
+          <span>Lee &amp; Lee UX Podcast</span>
+          <strong>Measuring UX with Lawton Pybus</strong>
         </a>
       </div>
     </section>
     <section>
       <h2>Speaking</h2>
+      <div class="talk"><time datetime="2027-01-29">Jan 29, 2027</time><strong>State of UXR</strong><span>UX Researchers’ Guild · Panel <em id="upcoming">Upcoming</em></span></div>
+      <div class="talk"><time datetime="2026-11-10">Nov 2026</time><strong><a href="https://measuringu.com/events/november-2026-webinar/">Taking the U Out of UX: An Empirical Analysis of Synthetic Users</a></strong><span>MeasuringU · Webinar panel</span></div>
       <div class="talk"><time>Oct 2026</time><strong><a href="https://www.quantuxcon.org/quant-ux-con/quant-ux-con-2026">Can synthetic users replicate a stable UX benchmark?</a></strong><span>Quant UX Con <em>Best Presentation · Audience vote</em></span></div>
+      <div class="talk"><time datetime="2026-05-08">May 2026</time><strong>An empirical scorecard for AI in UX research</strong><span>UXPA Boston</span></div>
       <div class="talk"><time>Jun 2024</time><strong><a href="https://uxpa2024.org/sessions/ux-researcher-career-ladders-a-data-driven-approach-to-charting-your-course/">UX researcher career ladders: A data-driven approach to charting your course</a></strong><span>UXPA Fort Lauderdale</span></div>
       <div class="talk"><time>Jun 2024</time><strong><a href="https://www.quantuxcon.org/quant-ux-con/past-conference-archives">How teams hire researchers and data scientists today</a></strong><span>Quant UX Con</span></div>
       <div class="talk"><time>Mar 2024</time><strong><a href="https://rallyuxr.com/post/lawton-pybus-on-how-uxr-teams-hire-today">How UX research teams hire today</a></strong><span>Rally AMA</span></div>
-      <details><summary>Earlier appearances · 2021–2023</summary>
+      <div id="earlier-talks">
       <div class="talk"><time>Jun 2023</time><strong>Best practices for unmoderated think-alouds</strong><span>UXPA Austin</span></div>
       <div class="talk"><time>Jun 2023</time><strong>How teams hire UX researchers: A survey of current trends and best practices</strong><span>UXPA Austin</span></div>
       <div class="talk"><time>Jun 2022</time><strong>Extra time, not extra effort: How durations impact online studies</strong><span>UXPA San Diego · Poster</span></div>
@@ -190,12 +251,13 @@
       <div class="talk"><time>May 2021</time><strong>Small steps towards a UX practice</strong><span>Boulder Startup Week · Panel</span></div>
       <div class="talk"><time>May 2021</time><strong>Testing product and business ideas with UX research</strong><span>Boulder Startup Week</span></div>
       <div class="talk"><time>May 2021</time><strong>3 mistakes that hurt your user interviews</strong><span>Avocademy</span></div>
-      </details>
+      </div>
+      <button class="archive-toggle" type="button" aria-controls="earlier-talks" aria-expanded="false" hidden>Earlier appearances · 2021–2023</button>
     </section>
     <section id="contact" aria-labelledby="contact-title">
       <div>
         <h2 id="contact-title">Get in touch</h2>
-        <p>Have a research question or a speaking invitation? I’d love to hear from you.</p>
+        <p>Have a research question, a speaking invitation, or a team you’re building? I’d love to hear from you.</p>
         <a class="profile" href="https://www.linkedin.com/in/lawtonpybus/">Connect on LinkedIn</a>
       </div>
       <!-- Use the public Web3Forms access key and require hCaptcha in the dashboard. -->
@@ -221,6 +283,18 @@
   </main>
   <script src="contact.js" defer></script>
   <script>
+    const archive = document.getElementById('earlier-talks');
+    const toggle = document.querySelector('.archive-toggle');
+    const moreLabel = toggle.textContent;
+    archive.hidden = true;
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+      archive.hidden = !archive.hidden;
+      toggle.setAttribute('aria-expanded', String(!archive.hidden));
+      toggle.textContent = archive.hidden ? moreLabel : 'Show fewer';
+      if (archive.hidden) requestAnimationFrame(() => toggle.scrollIntoView({block:'center', behavior:'instant'}));
+    });
+    if (Date.now() >= Date.parse('2027-01-30T07:00:00Z')) document.getElementById('upcoming')?.remove();
     document.querySelectorAll('.rail').forEach(rail => {
       const controls = rail.closest('section').querySelector('.controls');
       const [previous, next] = controls.querySelectorAll('button');
