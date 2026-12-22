@@ -43,7 +43,7 @@
 
 
   const script = document.createElement('script');
-  feedback.textContent = 'Loading verification…';
+  feedback.textContent = '';
   function unavailable() {
     button.disabled = true;
     feedback.textContent = 'Verification unavailable. Please reload or reach me on LinkedIn.';
@@ -67,7 +67,11 @@
     });
     feedback.textContent = 'Complete verification to send.';
   };
+  // hCaptcha is a third-party download, so wait until someone starts filling in the form.
+  form.addEventListener('focusin', () => {
+    feedback.textContent = 'Loading verification…';
+    document.head.append(script);
+  }, {once:true});
   script.onerror = unavailable;
   script.src = 'https://js.hcaptcha.com/1/api.js?onload=loadContactCaptcha&render=explicit&recaptchacompat=off';
-  document.head.append(script);
 })();

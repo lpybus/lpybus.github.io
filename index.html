@@ -105,7 +105,7 @@
           MeasuringU
           <small>UX Research Intern → Associate UX Researcher → Lead UX Researcher</small>
         </li>
-        <li>
+        <li id="nc-state">
           <time>2013–2018</time>
           <img src="images/ncsu.png" alt="" width="40" height="40">
           NC State
@@ -135,45 +135,27 @@
       <div id="articles" class="rail">
         <a href="https://depth.drillbitlabs.com/p/your-brain-on-chatgpt-for-ux-research">
           <img src="images/dtop0.webp" width="446" height="440" alt="">
-          <span>Depth</span>
+          <span>Depth · Jul 2025</span>
           <strong>The MIT study that could change how UX researchers use AI</strong>
           <p>What happens to your thinking when you ask ChatGPT for a first draft instead of writing one yourself?</p>
         </a>
         <a href="https://depth.drillbitlabs.com/p/what-we-can-learn-from-ux-research">
           <img src="images/dtop2.webp" width="440" height="440" alt="">
-          <span>Depth</span>
+          <span>Depth · Jul 2024</span>
           <strong>What we can learn from UX Research job descriptions</strong>
           <p>We used job postings to map how employers’ expectations change as researchers move up the career ladder.</p>
         </a>
-        <a href="https://www.quarterinchhole.com/p/measuring-users-mental-models">
-          <img src="images/qtop4.webp" width="440" height="440" alt="">
-          <span>The ¼″ Hole</span>
-          <strong>Measuring users’ mental models</strong>
-          <p>How can you tell whether a product works the way people expect it to?</p>
-        </a>
-        <a href="https://medium.com/p/5a94c4637127">
-          <img src="images/med23.webp" width="320" height="214" alt="">
-          <span>Medium</span>
-          <strong>How have the layoffs impacted UX roles?</strong>
-          <p>I looked at who lost their jobs in the 2022 tech layoffs and how researchers fared compared with designers.</p>
-        </a>
         <a href="https://www.quarterinchhole.com/p/self-paced-ux-research-degree">
           <img src="images/qtop1.webp" width="440" height="440" alt="">
-          <span>The ¼″ Hole</span>
+          <span>The ¼″ Hole · Jun 2024</span>
           <strong>A self-paced degree in UX research</strong>
           <p>Here’s how I’d build a UX research curriculum on a budget, from foundational reading to hands-on practice.</p>
         </a>
-        <a href="https://medium.com/p/f8f6f89b5a2e">
-          <img src="images/med21.webp" width="320" height="214" alt="">
-          <span>Medium</span>
-          <strong>Can ChatGPT write a proper usability test script?</strong>
-          <p>I asked ChatGPT to write a usability test and checked where a researcher would need to step in.</p>
-        </a>
-        <a href="https://medium.com/p/3ba961ad67bd">
-          <img src="images/med35.webp" width="320" height="214" alt="">
-          <span>Medium</span>
-          <strong>Why I won’t be participating in ADPList’s controversial feature</strong>
-          <p>I make the case for keeping mentorship free so the next generation can pay it forward.</p>
+        <a href="https://www.quarterinchhole.com/p/measuring-users-mental-models">
+          <img src="images/qtop4.webp" width="440" height="440" alt="">
+          <span>The ¼″ Hole · Feb 2024</span>
+          <strong>Measuring users’ mental models</strong>
+          <p>How can you tell whether a product works the way people expect it to?</p>
         </a>
       </div>
       <nav aria-label="All writing">
@@ -281,6 +263,7 @@
       </form>
     </section>
   </main>
+  <script src="backstory.js"></script>
   <script src="contact.js" defer></script>
   <script>
     const archive = document.getElementById('earlier-talks');
@@ -298,18 +281,23 @@
     document.querySelectorAll('.rail').forEach(rail => {
       const controls = rail.closest('section').querySelector('.controls');
       const [previous, next] = controls.querySelectorAll('button');
+      const secret = rail.id === 'career' && window.careerStory?.(rail, next, update);
       function update() {
         const end = rail.scrollWidth - rail.clientWidth;
-        controls.hidden = end < 2;
+        controls.hidden = end < 2 && !secret;
         previous.disabled = rail.scrollLeft < 2;
-        next.disabled = end - rail.scrollLeft < 2;
+        const atEnd = end - rail.scrollLeft < 2;
+        if (secret && !atEnd) secret.reset();
+        next.disabled = atEnd && (!secret || secret.revealed);
       }
       function move(direction) {
         const step = rail.children[1].offsetLeft - rail.children[0].offsetLeft;
         rail.scrollBy({left: direction * step});
       }
       previous.onclick = () => move(-1);
-      next.onclick = () => move(1);
+      next.onclick = () => {
+        if (!secret || !secret.tryRight()) move(1);
+      };
       rail.addEventListener('scroll', update);
       new ResizeObserver(update).observe(rail);
       update();
